@@ -1,0 +1,11 @@
+Detector de vulnerabilidades de Wazuh 4.14.11 (índice wazuh-states-vulnerabilities-*), agente 001
+
+ANTES (2026-12-06, kernels 147 + 151 instalados)
+  Total 4451  |  Critical 47  High 1147  Medium 1799  Low 369  sin clasificar 1089
+  linux-image-6.8.0-147-generic  3639  (kernel viejo de respaldo, no se usaba)
+  linux-image-6.8.0-151-generic   812  (kernel en ejecución)
+
+DESPUÉS (apt upgrade: kernel 155; purga del 147; el 151 queda de respaldo)
+  Total 1624  |  Critical 20  High 426  Medium 732  Low 104  sin clasificar 342
+  linux-image-6.8.0-155-generic   812  (kernel en ejecución)
+  linux-image-6.8.0-151-generic   812  (respaldo)

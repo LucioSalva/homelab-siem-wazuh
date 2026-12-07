@@ -1,0 +1,32 @@
+<!-- Reglas locales del home lab (homelab-siem-wazuh) -->
+<!-- Rango 100000-120000 reservado por Wazuh para reglas propias. -->
+
+<group name="local,syscheck,persistencia,">
+
+  <!--
+  Una llave nueva en authorized_keys es la puerta trasera más común después de
+  una intrusión: el atacante puede volver aunque se cambie la contraseña.
+  La regla genérica de FIM (550/554) la deja en nivel 5-7; aquí sube a 12.
+  -->
+  <rule id="100100" level="12">
+    <if_sid>550,554</if_sid>
+    <field name="file" type="pcre2">/\.ssh/authorized_keys2?$</field>
+    <description>Persistencia: se modificó un authorized_keys ($(file)). Posible puerta trasera SSH.</description>
+    <mitre>
+      <id>T1098.004</id>
+    </mitre>
+    <group>pci_dss_10.2.7,pci_dss_11.5,nist_800_53_SI.7,</group>
+  </rule>
+
+  <!-- Cambios en sudoers: escalada de privilegios (T1548.003) -->
+  <rule id="100101" level="12">
+    <if_sid>550,553,554</if_sid>
+    <field name="file" type="pcre2">^/etc/sudoers(\.d/.*)?$</field>
+    <description>Escalada de privilegios: se modificó la configuración de sudo ($(file)).</description>
+    <mitre>
+      <id>T1548.003</id>
+    </mitre>
+    <group>pci_dss_10.2.7,pci_dss_11.5,nist_800_53_SI.7,</group>
+  </rule>
+
+</group>

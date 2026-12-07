@@ -1,0 +1,128 @@
+CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.
+Agente: 001 (servidor del home lab)  Fecha: 2026-12-06
+Passed 141  Failed 123  Not applicable 15  Score 53%
+
+Controles fallidos (123):
+35509  Ensure unused filesystems kernel modules are not available.
+35510  Ensure /tmp is a separate partition.
+35511  Ensure nodev option set on /tmp partition.
+35512  Ensure nosuid option set on /tmp partition.
+35513  Ensure noexec option set on /tmp partition.
+35517  Ensure noexec option set on /dev/shm partition.
+35518  Ensure separate partition exists for /home.
+35519  Ensure nodev option set on /home partition.
+35520  Ensure nosuid option set on /home partition.
+35521  Ensure separate partition exists for /var.
+35522  Ensure nodev option set on /var partition.
+35523  Ensure nosuid option set on /var partition.
+35524  Ensure separate partition exists for /var/tmp.
+35525  Ensure nodev option set on /var/tmp partition.
+35526  Ensure nosuid option set on /var/tmp partition.
+35527  Ensure noexec option set on /var/tmp partition.
+35528  Ensure separate partition exists for /var/log.
+35529  Ensure nodev option set on /var/log partition.
+35530  Ensure nosuid option set on /var/log partition.
+35531  Ensure noexec option set on /var/log partition.
+35532  Ensure separate partition exists for /var/log/audit.
+35533  Ensure nodev option set on /var/log/audit partition.
+35534  Ensure nosuid option set on /var/log/audit partition.
+35535  Ensure noexec option set on /var/log/audit partition.
+35536  Ensure AppArmor is installed.
+35537  Ensure AppArmor is enabled in the bootloader configuration.
+35539  Ensure all AppArmor Profiles are enforcing.
+35540  Ensure bootloader password is set.
+35543  Ensure core dumps are restricted.
+35545  Ensure Automatic Error Reporting is not enabled.
+35573  Ensure rsync services are not in use.
+35574  Ensure samba file server services are not in use.
+35580  Ensure X window server services are not in use.
+35581  Ensure mail transfer agent is configured for local-only mode.
+35585  Ensure telnet client is not installed.
+35587  Ensure ftp client is not installed.
+35588  Ensure systemd-timesyncd configured with authorized timeserver.
+35591  Ensure chrony is running as user _chrony.
+35592  Ensure chrony is enabled and running.
+35600  Ensure crontab is restricted to authorized users.
+35601  Ensure at is restricted to authorized users.
+35606  Ensure rds kernel module is not available.
+35607  Ensure sctp kernel module is not available.
+35608  Ensure ip forwarding is disabled.
+35609  Ensure packet redirect sending is disabled.
+35613  Ensure secure icmp redirects are not accepted.
+35614  Ensure reverse path filtering is enabled.
+35616  Ensure suspicious packets are logged.
+35618  Ensure ipv6 router advertisements are not accepted.
+35619  Ensure a single firewall configuration utility is in use.
+35623  Ensure ufw loopback traffic is configured.
+35624  Ensure ufw default deny firewall policy.
+35626  Ensure ufw is uninstalled or disabled with nftables.
+35627  Ensure iptables are flushed with nftables.
+35629  Ensure nftables base chains exist.
+35631  Ensure nftables service is enabled.
+35632  Ensure nftables rules are permanent.
+35633  Ensure iptables packages are installed.
+35634  Ensure nftables is not in use with iptables.
+35635  Ensure ufw is not in use with iptables.
+35636  Ensure iptables default deny firewall policy.
+35637  Ensure iptables loopback traffic is configured.
+35638  Ensure ip6tables default deny firewall policy.
+35639  Ensure ip6tables loopback traffic is configured.
+35643  Ensure sshd access is configured.
+35647  Ensure sshd DisableForwarding is enabled.
+35652  Ensure sshd LoginGraceTime is configured.
+35654  Ensure sshd MACs are configured.
+35657  Ensure sshd MaxStartups is configured.
+35659  Ensure sshd PermitRootLogin is disabled.
+35664  Ensure sudo log file exists.
+35668  Ensure access to the su command is restricted.
+35671  Ensure libpam-pwquality is installed.
+35672  Ensure pam_unix module is enabled.
+35673  Ensure pam_faillock module is enabled.
+35674  Ensure pam_pwquality module is enabled.
+35675  Ensure pam_pwhistory module is enabled.
+35676  Ensure password failed attempts lockout is configured.
+35677  Ensure password unlock time is configured.
+35678  Ensure password failed attempts lockout includes root account.
+35687  Ensure password history remember is configured.
+35688  Ensure password history is enforced for the root user.
+35689  Ensure pam_pwhistory includes use_authtok.
+35690  Ensure pam_unix does not include nullok.
+35693  Ensure pam_unix includes use_authtok.
+35694  Ensure password expiration is configured.
+35695  Ensure minimum password days is configured.
+35698  Ensure inactive password lock is configured.
+35703  Ensure root user umask is configured.
+35705  Ensure default user shell timeout is configured.
+35708  Ensure journald log file rotation is configured.
+35710  Ensure systemd-journal-upload authentication is configured.
+35719  Ensure rsyslog log file creation mode is configured.
+35720  Ensure rsyslog is configured to send logs to a remote log host.
+35722  Ensure access to all logfiles has been configured.
+35723  Ensure auditd packages are installed.
+35725  Ensure auditing for processes that start prior to auditd is enabled.
+35726  Ensure audit_backlog_limit is sufficient.
+35728  Ensure audit logs are not automatically deleted.
+35729  Ensure system is disabled when audit logs are full.
+35730  Ensure system warns when audit logs are low on space.
+35731  Ensure changes to system administration scope (sudoers) is collected.
+35732  Ensure actions as another user are always logged.
+35733  Ensure events that modify the sudo log file are collected.
+35734  Ensure events that modify date and time information are collected.
+35735  Ensure events that modify the system's network environment are collected.
+35736  Ensure unsuccessful file access attempts are collected.
+35737  Ensure events that modify user/group information are collected.
+35738  Ensure discretionary access control permission modification events are collected.
+35739  Ensure successful file system mounts are collected.
+35740  Ensure session initiation information is collected.
+35741  Ensure login and logout events are collected.
+35742  Ensure file deletion events by users are collected.
+35743  Ensure events that modify the system's Mandatory Access Controls are collected.
+35744  Ensure successful and unsuccessful attempts to use the chcon command are collected.
+35745  Ensure successful and unsuccessful attempts to use the setfacl command are collected.
+35746  Ensure successful and unsuccessful attempts to use the chacl command are collected.
+35747  Ensure successful and unsuccessful attempts to use the usermod command are collected.
+35748  Ensure kernel module loading unloading and modification is collected.
+35749  Ensure the audit configuration is immutable.
+35752  Ensure audit configuration files mode is configured.
+35755  Ensure audit tools mode is configured.
+35760  Ensure cryptographic mechanisms are used to protect the integrity of audit tools.

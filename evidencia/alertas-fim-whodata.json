@@ -1,0 +1,448 @@
+[
+  {
+    "timestamp": "2026-12-07T01:37:59.576+0000",
+    "rule": {
+      "level": 5,
+      "description": "File added to the system.",
+      "id": "554",
+      "firedtimes": 1,
+      "mail": false,
+      "groups": [
+        "ossec",
+        "syscheck",
+        "syscheck_entry_added",
+        "syscheck_file"
+      ],
+      "pci_dss": [
+        "11.5"
+      ],
+      "gpg13": [
+        "4.11"
+      ],
+      "gdpr": [
+        "II_5.1.f"
+      ],
+      "hipaa": [
+        "164.312.c.1",
+        "164.312.c.2"
+      ],
+      "nist_800_53": [
+        "SI.7"
+      ],
+      "tsc": [
+        "PI1.4",
+        "PI1.5",
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "lucio2488",
+      "ip": "127.0.0.1"
+    },
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "id": "1796607479.2014438",
+    "full_log": "File '/etc/sudoers.d/prueba-fim' added\nMode: whodata\n",
+    "syscheck": {
+      "path": "/etc/sudoers.d/prueba-fim",
+      "mode": "whodata",
+      "size_after": "0",
+      "perm_after": "rw-r-----",
+      "uid_after": "0",
+      "gid_after": "0",
+      "md5_after": "d41d8cd98f00b204e9800998ecf8427e",
+      "sha1_after": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uname_after": "root",
+      "gname_after": "root",
+      "mtime_after": "2026-12-07T01:37:59",
+      "inode_after": 6554891,
+      "event": "added",
+      "audit": {
+        "user": {
+          "id": "0",
+          "name": "root"
+        },
+        "process": {
+          "id": "219980",
+          "name": "/usr/bin/touch",
+          "cwd": "/home/lucio/docker/wazuh/single-node",
+          "parent_cwd": "/home/lucio/docker/wazuh/single-node",
+          "ppid": "219979"
+        },
+        "group": {
+          "id": "0",
+          "name": "root"
+        },
+        "login_user": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "effective_user": {
+          "id": "0",
+          "name": "root"
+        }
+      }
+    },
+    "decoder": {
+      "name": "syscheck_new_entry"
+    },
+    "location": "syscheck"
+  },
+  {
+    "timestamp": "2026-12-07T01:38:04.600+0000",
+    "rule": {
+      "level": 7,
+      "description": "File deleted.",
+      "id": "553",
+      "mitre": {
+        "id": [
+          "T1070.004",
+          "T1485"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Impact"
+        ],
+        "technique": [
+          "File Deletion",
+          "Data Destruction"
+        ]
+      },
+      "firedtimes": 1,
+      "mail": false,
+      "groups": [
+        "ossec",
+        "syscheck",
+        "syscheck_entry_deleted",
+        "syscheck_file"
+      ],
+      "pci_dss": [
+        "11.5"
+      ],
+      "gpg13": [
+        "4.11"
+      ],
+      "gdpr": [
+        "II_5.1.f"
+      ],
+      "hipaa": [
+        "164.312.c.1",
+        "164.312.c.2"
+      ],
+      "nist_800_53": [
+        "SI.7"
+      ],
+      "tsc": [
+        "PI1.4",
+        "PI1.5",
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "lucio2488",
+      "ip": "127.0.0.1"
+    },
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "id": "1796607484.2016899",
+    "full_log": "File '/etc/sudoers.d/prueba-fim' deleted\nMode: whodata\n",
+    "syscheck": {
+      "path": "/etc/sudoers.d/prueba-fim",
+      "mode": "whodata",
+      "size_after": "0",
+      "perm_after": "rw-r-----",
+      "uid_after": "0",
+      "gid_after": "0",
+      "md5_after": "d41d8cd98f00b204e9800998ecf8427e",
+      "sha1_after": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uname_after": "root",
+      "gname_after": "root",
+      "mtime_after": "2026-12-07T01:37:59",
+      "inode_after": 6554891,
+      "event": "deleted",
+      "audit": {
+        "user": {
+          "id": "0",
+          "name": "root"
+        },
+        "process": {
+          "id": "220022",
+          "name": "/usr/bin/rm",
+          "cwd": "/home/lucio/docker/wazuh/single-node",
+          "parent_cwd": "/home/lucio/docker/wazuh/single-node",
+          "ppid": "220021"
+        },
+        "group": {
+          "id": "0",
+          "name": "root"
+        },
+        "login_user": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "effective_user": {
+          "id": "0",
+          "name": "root"
+        }
+      }
+    },
+    "decoder": {
+      "name": "syscheck_deleted"
+    },
+    "location": "syscheck"
+  },
+  {
+    "timestamp": "2026-12-07T01:43:40.445+0000",
+    "rule": {
+      "level": 7,
+      "description": "Integrity checksum changed.",
+      "id": "550",
+      "mitre": {
+        "id": [
+          "T1565.001"
+        ],
+        "tactic": [
+          "Impact"
+        ],
+        "technique": [
+          "Stored Data Manipulation"
+        ]
+      },
+      "firedtimes": 1,
+      "mail": false,
+      "groups": [
+        "ossec",
+        "syscheck",
+        "syscheck_entry_modified",
+        "syscheck_file"
+      ],
+      "pci_dss": [
+        "11.5"
+      ],
+      "gpg13": [
+        "4.11"
+      ],
+      "gdpr": [
+        "II_5.1.f"
+      ],
+      "hipaa": [
+        "164.312.c.1",
+        "164.312.c.2"
+      ],
+      "nist_800_53": [
+        "SI.7"
+      ],
+      "tsc": [
+        "PI1.4",
+        "PI1.5",
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "lucio2488",
+      "ip": "127.0.0.1"
+    },
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "id": "1796607820.2021872",
+    "full_log": "File '/home/lucio/.ssh/authorized_keys' modified\nMode: whodata\nChanged attributes: size,mtime,md5,sha1,sha256\nSize changed from '190' to '285'\nOld modification time was: '1796605716', now it is '1796607820'\nOld md5sum was: '39ab3d72fa9620d767513dcc899a2257'\nNew md5sum is : '2cff110288629d4de0177a81b9f0a7ce'\nOld sha1sum was: '48d239a7750f91e6d5f4fadb06cab44c3191e98d'\nNew sha1sum is : '8352ac329c860cac9a7b039e64def63abf57cfa1'\nOld sha256sum was: 'c0d93b5fde35187b4821874a6ae2788a8c00df076b43690d03a40c9baebed808'\nNew sha256sum is : 'c0e2516242152c4dc41d5f64ff9077ceb9412650380c0748448559e079ea7536'\n",
+    "syscheck": {
+      "path": "/home/lucio/.ssh/authorized_keys",
+      "mode": "whodata",
+      "size_before": "190",
+      "size_after": "285",
+      "perm_after": "rw-------",
+      "uid_after": "1000",
+      "gid_after": "1000",
+      "md5_before": "39ab3d72fa9620d767513dcc899a2257",
+      "md5_after": "2cff110288629d4de0177a81b9f0a7ce",
+      "sha1_before": "48d239a7750f91e6d5f4fadb06cab44c3191e98d",
+      "sha1_after": "8352ac329c860cac9a7b039e64def63abf57cfa1",
+      "sha256_before": "c0d93b5fde35187b4821874a6ae2788a8c00df076b43690d03a40c9baebed808",
+      "sha256_after": "c0e2516242152c4dc41d5f64ff9077ceb9412650380c0748448559e079ea7536",
+      "uname_after": "lucio",
+      "gname_after": "lucio",
+      "mtime_before": "2026-12-07T01:08:36",
+      "mtime_after": "2026-12-07T01:43:40",
+      "inode_after": 15861509,
+      "diff": "2a3\n> ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOwHzvyuy0IWdc3Gj77E3IOEok5f+7rFScJiDsXjI5XC atacante@kali\n",
+      "changed_attributes": [
+        "size",
+        "mtime",
+        "md5",
+        "sha1",
+        "sha256"
+      ],
+      "event": "modified",
+      "audit": {
+        "user": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "process": {
+          "id": "223161",
+          "name": "/usr/bin/bash",
+          "cwd": "/home/lucio/docker/wazuh/single-node",
+          "parent_name": "/usr/bin/bash",
+          "parent_cwd": "/home/lucio/docker/wazuh/single-node",
+          "ppid": "5153"
+        },
+        "group": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "login_user": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "effective_user": {
+          "id": "1000",
+          "name": "lucio"
+        }
+      }
+    },
+    "decoder": {
+      "name": "syscheck_integrity_changed"
+    },
+    "location": "syscheck"
+  },
+  {
+    "timestamp": "2026-12-07T01:43:50.467+0000",
+    "rule": {
+      "level": 7,
+      "description": "Integrity checksum changed.",
+      "id": "550",
+      "mitre": {
+        "id": [
+          "T1565.001"
+        ],
+        "tactic": [
+          "Impact"
+        ],
+        "technique": [
+          "Stored Data Manipulation"
+        ]
+      },
+      "firedtimes": 2,
+      "mail": false,
+      "groups": [
+        "ossec",
+        "syscheck",
+        "syscheck_entry_modified",
+        "syscheck_file"
+      ],
+      "pci_dss": [
+        "11.5"
+      ],
+      "gpg13": [
+        "4.11"
+      ],
+      "gdpr": [
+        "II_5.1.f"
+      ],
+      "hipaa": [
+        "164.312.c.1",
+        "164.312.c.2"
+      ],
+      "nist_800_53": [
+        "SI.7"
+      ],
+      "tsc": [
+        "PI1.4",
+        "PI1.5",
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "lucio2488",
+      "ip": "127.0.0.1"
+    },
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "id": "1796607830.2023642",
+    "full_log": "File '/home/lucio/.ssh/authorized_keys' modified\nMode: whodata\nChanged attributes: size,inode,mtime,md5,sha1,sha256\nSize changed from '285' to '190'\nOld modification time was: '1796607820', now it is '1796607830'\nOld inode was: '15861509', now it is '15860044'\nOld md5sum was: '2cff110288629d4de0177a81b9f0a7ce'\nNew md5sum is : '39ab3d72fa9620d767513dcc899a2257'\nOld sha1sum was: '8352ac329c860cac9a7b039e64def63abf57cfa1'\nNew sha1sum is : '48d239a7750f91e6d5f4fadb06cab44c3191e98d'\nOld sha256sum was: 'c0e2516242152c4dc41d5f64ff9077ceb9412650380c0748448559e079ea7536'\nNew sha256sum is : 'c0d93b5fde35187b4821874a6ae2788a8c00df076b43690d03a40c9baebed808'\n",
+    "syscheck": {
+      "path": "/home/lucio/.ssh/authorized_keys",
+      "mode": "whodata",
+      "size_before": "285",
+      "size_after": "190",
+      "perm_after": "rw-------",
+      "uid_after": "1000",
+      "gid_after": "1000",
+      "md5_before": "2cff110288629d4de0177a81b9f0a7ce",
+      "md5_after": "39ab3d72fa9620d767513dcc899a2257",
+      "sha1_before": "8352ac329c860cac9a7b039e64def63abf57cfa1",
+      "sha1_after": "48d239a7750f91e6d5f4fadb06cab44c3191e98d",
+      "sha256_before": "c0e2516242152c4dc41d5f64ff9077ceb9412650380c0748448559e079ea7536",
+      "sha256_after": "c0d93b5fde35187b4821874a6ae2788a8c00df076b43690d03a40c9baebed808",
+      "uname_after": "lucio",
+      "gname_after": "lucio",
+      "mtime_before": "2026-12-07T01:43:40",
+      "mtime_after": "2026-12-07T01:43:50",
+      "inode_before": 15861509,
+      "inode_after": 15860044,
+      "diff": "3d2\n< ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOwHzvyuy0IWdc3Gj77E3IOEok5f+7rFScJiDsXjI5XC atacante@kali\n",
+      "changed_attributes": [
+        "size",
+        "inode",
+        "mtime",
+        "md5",
+        "sha1",
+        "sha256"
+      ],
+      "event": "modified",
+      "audit": {
+        "user": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "process": {
+          "id": "223197",
+          "name": "/usr/bin/sed",
+          "cwd": "/home/lucio/docker/wazuh/single-node",
+          "parent_name": "/usr/bin/bash",
+          "parent_cwd": "/home/lucio/docker/wazuh/single-node",
+          "ppid": "5153"
+        },
+        "group": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "login_user": {
+          "id": "1000",
+          "name": "lucio"
+        },
+        "effective_user": {
+          "id": "1000",
+          "name": "lucio"
+        }
+      }
+    },
+    "decoder": {
+      "name": "syscheck_integrity_changed"
+    },
+    "location": "syscheck"
+  }
+]

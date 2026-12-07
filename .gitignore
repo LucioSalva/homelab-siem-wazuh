@@ -1,0 +1,7 @@
+# Secretos del despliegue (nunca deben llegar aquí, por si acaso)
+.env
+*.key
+*.pem
+id_*
+# Reportes crudos
+*.dat

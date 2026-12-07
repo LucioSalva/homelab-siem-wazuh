@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-12-07T00:50:57.046+0000",
+  "rule": {
+    "level": 10,
+    "description": "sshd: brute force trying to get access to the system. Non existent user.",
+    "id": "5712",
+    "mitre": {
+      "id": [
+        "T1110"
+      ],
+      "tactic": [
+        "Credential Access"
+      ],
+      "technique": [
+        "Brute Force"
+      ]
+    },
+    "frequency": 8,
+    "firedtimes": 1,
+    "mail": false,
+    "groups": [
+      "syslog",
+      "sshd",
+      "authentication_failures"
+    ],
+    "gdpr": [
+      "IV_35.7.d",
+      "IV_32.2"
+    ],
+    "hipaa": [
+      "164.312.b"
+    ],
+    "nist_800_53": [
+      "SI.4",
+      "AU.14",
+      "AC.7"
+    ],
+    "pci_dss": [
+      "11.4",
+      "10.2.4",
+      "10.2.5"
+    ],
+    "tsc": [
+      "CC6.1",
+      "CC6.8",
+      "CC7.2",
+      "CC7.3"
+    ]
+  },
+  "agent": {
+    "id": "001",
+    "name": "lucio2488",
+    "ip": "127.0.0.1"
+  },
+  "manager": {
+    "name": "wazuh.manager"
+  },
+  "id": "1796604657.1878742",
+  "previous_output": "Dec 07 00:50:55 lucio2488 sshd[199883]: Invalid user hacker from 192.168.X.X port 33720\nDec 07 00:50:54 lucio2488 sshd[199880]: Invalid user hacker from 192.168.X.X port 33714\nDec 07 00:50:54 lucio2488 sshd[199878]: Invalid user hacker from 192.168.X.X port 33708\nDec 07 00:50:53 lucio2488 sshd[199876]: Invalid user hacker from 192.168.X.X port 33700\nDec 07 00:50:52 lucio2488 sshd[199873]: Invalid user hacker from 192.168.X.X port 33684\nDec 07 00:50:52 lucio2488 sshd[199871]: Invalid user hacker from 192.168.X.X port 33670\nDec 07 00:50:51 lucio2488 sshd[199869]: Invalid user hacker from 192.168.X.X port 33666",
+  "full_log": "Dec 07 00:50:55 lucio2488 sshd[199885]: Invalid user hacker from 192.168.X.X port 33722",
+  "predecoder": {
+    "program_name": "sshd",
+    "timestamp": "Dec 07 00:50:55",
+    "hostname": "lucio2488"
+  },
+  "decoder": {
+    "parent": "sshd",
+    "name": "sshd"
+  },
+  "data": {
+    "srcip": "192.168.X.X",
+    "srcport": "33722",
+    "srcuser": "hacker"
+  },
+  "location": "journald"
+}

@@ -1,0 +1,27 @@
+
+<!-- homelab: FIM en tiempo real con whodata (quién hizo el cambio, vía auditd) -->
+<ossec_config>
+  <syscheck>
+    <!-- Acceso y privilegios: cambios aquí = posible escalada o puerta trasera -->
+    <directories whodata="yes" report_changes="yes">/etc/sudoers,/etc/sudoers.d</directories>
+    <directories whodata="yes" report_changes="yes">/etc/ssh/sshd_config,/etc/ssh/sshd_config.d</directories>
+    <directories whodata="yes" report_changes="yes">/root/.ssh,/home/lucio/.ssh</directories>
+    <!-- Cuentas: sin report_changes en shadow/gshadow (ya tienen nodiff: no se guardan hashes) -->
+    <directories whodata="yes" report_changes="yes">/etc/passwd,/etc/group</directories>
+    <directories whodata="yes">/etc/shadow,/etc/gshadow</directories>
+    <!-- Persistencia: tareas programadas -->
+    <directories whodata="yes" report_changes="yes">/etc/crontab,/etc/cron.d,/var/spool/cron/crontabs</directories>
+  </syscheck>
+</ossec_config>
+
+<!-- homelab: auditd usa la PRIMERA regla que coincide. Las reglas del hardening
+     (/etc/audit/rules.d/hardening.rules) vigilan las mismas rutas y se cargan antes
+     que las de Wazuh, así que los eventos llegan con sus etiquetas y no con wazuh_fim.
+     audit_key le dice a whodata que también procese esas etiquetas. -->
+<ossec_config>
+  <syscheck>
+    <whodata>
+      <audit_key>identidad,sudoers,ssh,llaves_ssh,cron</audit_key>
+    </whodata>
+  </syscheck>
+</ossec_config>
